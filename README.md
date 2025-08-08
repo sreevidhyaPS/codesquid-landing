@@ -37,7 +37,7 @@ Welcome to the **CodeSquid** front-end community login page. This is a modern Re
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/codesquid-landing.git
+   git clone https://github.com/sreevidhyaPS/codesquid-landing.git
    cd codesquid-landing
 
 
